@@ -58,6 +58,7 @@ fun NoteScreen(viewModel: NoteViewModel = hiltViewModel()) {
         Spacer(modifier = Modifier.height(16.dp))
 
         Button(
+            enabled = !title.isEmpty(),
             onClick = {
                 viewModel.insert(
                     Note(0, title, content, System.currentTimeMillis())
